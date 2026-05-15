@@ -1,0 +1,33 @@
+{
+  "commands": [
+    {
+      "name": "start",
+      "label": "Start server with file watching",
+      "run": "deno task start",
+      "cwd": ".",
+      "url": "http://localhost:8000",
+      "readyPattern": "Server running on http://localhost:(\\d+)"
+    },
+    {
+      "name": "dev",
+      "label": "Start dev server (ENV=dev)",
+      "run": "deno task dev",
+      "cwd": ".",
+      "url": "http://localhost:8000",
+      "readyPattern": "Server running on http://localhost:(\\d+)"
+    },
+    {
+      "name": "test",
+      "label": "Run tests",
+      "run": "deno task test",
+      "cwd": "."
+    },
+    {
+      "name": "check",
+      "label": "Type check",
+      "run": "deno task check",
+      "cwd": "."
+    }
+  ],
+  "notes": "Requires Deno 2.x. Server listens on port 8000 by default (override with PORT env var)."
+}
