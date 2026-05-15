@@ -1,5 +1,5 @@
-import postHtml from "npm:posthtml";
-import customElements  from 'npm:posthtml-custom-elements'
+import postHtml from "npm:posthtml@0.16.6";
+import customElements from "npm:posthtml-custom-elements@1.0.0";
 
 
 /**
